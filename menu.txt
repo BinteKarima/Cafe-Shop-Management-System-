@@ -1,0 +1,3 @@
+F01|Burger|250.0
+D01|Coffee|120.0
+F02|Cake|150.0
